@@ -37,7 +37,7 @@
       "url": "https://mikvahsoapnbath.github.io/",
       "logo": "https://mikvahsoapnbath.github.io/logo.png",
       "telephone": "+82-507-1388-4161",
-      "priceRange": "₩7,500–₩350,000",
+      "priceRange": "₩6,500–₩350,000",
       "paymentAccepted": "Cash, Credit Card, 온누리상품권, 성남사랑상품권, 경기지역화폐, 제로페이",
       "address": {
         "@type": "PostalAddress",
@@ -87,13 +87,26 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Product",
-              "name": "2027 새해 붉은 양 수제 비누 선물세트 (쇼핑백 포함)",
+              "name": "2027 새해 붉은 양 수제 비누 선물세트",
               "image": "https://mikvahsoapnbath.github.io/sheep-gift.jpg",
+              "description": "화이트·골드 컬러 양 모양 수제비누 선물세트입니다. 쇼핑백은 별도 옵션(+1,000원)으로 추가할 수 있습니다. 2027 새해 선물, 돌잔치·백일잔치 답례품, 명절·외국인 선물로 추천합니다.",
               "brand": { "@type": "Brand", "name": "미크바솝앤바스" }
             },
-            "price": "7500",
+            "price": "6500",
             "priceCurrency": "KRW",
             "url": "https://smartstore.naver.com/mikvahsoapnbath"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "색동 복주머니 수제 비누 선물세트",
+              "image": "https://mikvahsoapnbath.github.io/bokjumeoni-gift.jpg",
+              "description": "파스텔 색동과 금빛 福 장식을 담은 복주머니 모양 수제비누 선물세트입니다. 쇼핑백은 별도 옵션(+1,000원)으로 추가할 수 있습니다. 설·명절 선물, 외국인·출장 선물, 기관·행사 단체 답례품으로 구성 가능합니다.",
+              "brand": { "@type": "Brand", "name": "미크바솝앤바스" }
+            },
+            "price": "6500",
+            "priceCurrency": "KRW"
           },
           {
             "@type": "Offer",
@@ -150,7 +163,7 @@
           "name": "자체 제작 비누몰드나 새해 선물세트는 어디서 구매할 수 있나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "공식 네이버 스마트스토어(smartstore.naver.com/mikvahsoapnbath)에서 2027 붉은 양 비누 몰드(19,800원)와 새해 수제 비누 선물세트(7,500원) 등을 전국 택배로 주문하실 수 있습니다."
+            "text": "공식 네이버 스마트스토어(smartstore.naver.com/mikvahsoapnbath)에서 2027 붉은 양 비누 몰드(19,800원)와 새해 수제 비누 선물세트(6,500원, 쇼핑백 옵션 +1,000원) 등을 전국 택배로 주문하실 수 있습니다."
           }
         },
         {
@@ -438,7 +451,36 @@ section.block:last-of-type { border-bottom: none; }
   margin-top: 14px;
 }
 @media (min-width: 680px) {
-  .gallery-4 { grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .gallery-4 { grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 16px; }
+}
+.card-feature {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+@media (min-width: 680px) {
+  .card-feature {
+    margin-top: 16px;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 22px;
+    align-items: center;
+  }
+}
+.feature-media {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  min-width: 0;
+}
+.feature-media .product-img { margin-bottom: 0; }
+.feature-body { min-width: 0; }
+.price-note {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--ink-soft);
 }
 .gallery-item {
   margin: 0;
@@ -642,11 +684,11 @@ footer.site-footer strong { color: var(--ink-soft); }
           <p>2027년 정미년(丁未年)을 맞아 미크바솝앤바스에서 직접 개발한 수제 실리콘 비누몰드입니다. 양털과 뿔 디테일까지 정교하게 담아 시즌 상품과 공방 수업용으로 잘 어울립니다.</p>
         </article>
         <article class="card">
-          <img src="sheep-gift.jpg" alt="2027 새해 붉은 양 수제 비누 선물세트 (福 스티커·쇼핑백 포함)" class="product-img">
+          <img src="sheep-gift.jpg" alt="2027 새해 붉은 양 수제 비누 선물세트 (福 스티커·쇼핑백)" class="product-img">
           <span class="card-tag">새해 · 답례품 · 선물</span>
           <h3>2027 새해 붉은 양 수제 비누 선물세트</h3>
-          <p class="price">7,500원</p>
-          <p>쇼핑백이 포함된 화이트·골드 컬러 양 모양 수제비누 선물세트입니다. 2027 새해 선물, 돌잔치·백일잔치 답례품, 명절·외국인 선물로 추천합니다.</p>
+          <p class="price">6,500원 <span class="price-note">(쇼핑백 옵션 +1,000원)</span></p>
+          <p>화이트·골드 컬러 양 모양 수제비누 선물세트입니다. 쇼핑백은 별도 옵션(+1,000원)으로 추가할 수 있습니다. 2027 새해 선물, 돌잔치·백일잔치 답례품, 명절·외국인 선물로 추천합니다.</p>
         </article>
       </div>
       <div class="gallery-4">
@@ -667,6 +709,18 @@ footer.site-footer strong { color: var(--ink-soft); }
           <figcaption>실측 83g</figcaption>
         </figure>
       </div>
+      <article class="card card-feature">
+        <div class="feature-media">
+          <img src="bokjumeoni-gift.jpg" alt="색동 복주머니 수제 비누 선물세트 (복주머니 선물박스와 미크바 쇼핑백)" class="product-img" loading="lazy">
+          <img src="bokjumeoni-bulk.jpg" alt="색동 복주머니 수제 비누 선물세트 단체 답례품 박스 구성" class="product-img" loading="lazy">
+        </div>
+        <div class="feature-body">
+          <span class="card-tag">명절 · 단체 답례품 · 한국선물</span>
+          <h3>색동 복주머니 수제 비누 선물세트</h3>
+          <p class="price">6,500원 <span class="price-note">(쇼핑백 옵션 +1,000원)</span></p>
+          <p>파스텔 색동과 금빛 福 장식을 담은 복주머니 모양 수제비누 선물세트입니다. 쇼핑백은 별도 옵션(+1,000원)으로 추가할 수 있습니다. 설·명절 선물, 외국인·출장 선물, 기관·행사 단체 답례품으로 구성 가능합니다.</p>
+        </div>
+      </article>
     </section>
 
     <section class="block" id="classes">
