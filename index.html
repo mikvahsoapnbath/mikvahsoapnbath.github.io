@@ -197,6 +197,8 @@
 </script>
 <meta name="theme-color" content="#FAFAF8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0E0F0E" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#FAFAF8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E0F0E" media="(prefers-color-scheme: dark)">
 <style>
 /*
   MIKVAH SOAP & BATH — 2026 editorial gallery rewrite
@@ -353,6 +355,17 @@ button{-webkit-tap-highlight-color:transparent}
 .head-cta span{display:inline-block;transition:transform .35s var(--ease)}
 .head-cta:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .head-cta:hover span{transform:translate(2px,-2px)}
+/* header flips to dark glass while it rides over the dark Visit band */
+.site-head.is-on-dark,.site-head.is-on-dark.is-scrolled{
+  background:color-mix(in srgb,var(--dark) 80%,transparent);border-bottom-color:var(--dark-line);
+}
+.site-head.is-on-dark .brand,.site-head.is-on-dark .brand-en{color:var(--dark-ink)}
+.site-head.is-on-dark .brand-ko{color:var(--dark-mute)}
+.site-head.is-on-dark .brand-logo{box-shadow:0 0 0 1px var(--dark-line)}
+.site-head.is-on-dark .nav a{color:var(--dark-mute)}
+.site-head.is-on-dark .nav a:hover,.site-head.is-on-dark .nav a:focus-visible{color:var(--dark-ink)}
+.site-head.is-on-dark .head-cta{color:var(--dark-ink);border-color:var(--dark-line)}
+.site-head.is-on-dark .head-cta:hover{background:var(--lime);color:#111;border-color:var(--lime)}
 @media (max-width:900px){.head-cta{display:none}}
 @media (max-width:720px){.nav{display:none}}
 
@@ -643,6 +656,7 @@ button{-webkit-tap-highlight-color:transparent}
   display:flex;gap:clamp(10px,1.4vw,20px);
   overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
   scrollbar-width:none;padding:4px max(var(--pad),calc((100vw - var(--max))/2 + var(--pad))) 6px;
+  scroll-padding-inline:max(var(--pad),calc((100vw - var(--max))/2 + var(--pad)));
 }
 .lookbook-track::-webkit-scrollbar{display:none}
 .lb-item{flex:0 0 auto;width:clamp(230px,26vw,380px);scroll-snap-align:start;min-width:0}
@@ -1315,9 +1329,17 @@ button{-webkit-tap-highlight-color:transparent}
 
   /* Sticky header hairline on scroll */
   var head = doc.getElementById('siteHead');
-  var onHeadScroll = function(){ if(head){ head.classList.toggle('is-scrolled', window.scrollY > 8); } };
+  var visitBand = doc.getElementById('visit');
+  var onHeadScroll = function(){
+    if(!head){ return; }
+    head.classList.toggle('is-scrolled', window.scrollY > 8);
+    if(visitBand){
+      head.classList.toggle('is-on-dark', visitBand.getBoundingClientRect().top <= 64);
+    }
+  };
   onHeadScroll();
   window.addEventListener('scroll', onHeadScroll, {passive:true});
+  window.addEventListener('resize', onHeadScroll);
 
   /* Scroll reveal (graceful: everything visible without JS or with reduced motion) */
   var reveals = [].slice.call(doc.querySelectorAll('[data-reveal]'));
