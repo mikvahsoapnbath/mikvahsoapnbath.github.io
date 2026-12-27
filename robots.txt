@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mikvahsoapnbath.github.io/sitemap.xml
