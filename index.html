@@ -124,10 +124,28 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "강사반 · 창업반 · 해외비즈니스반",
-              "description": "ISCAA 교육 과정 · 강사 양성 및 파견 연계 · 공방/브랜드 창업 · 해외 비즈니스 과정 · 별도 문의"
+              "name": "ISCAA 강사반 (수료증 · 강사 파견)",
+              "description": "수제비누·화장품 수업을 직접 기획하고 가르치고 싶은 분을 위한 과정. 커리큘럼·교안·수업 운영 노하우, ISCAA 수료증 발급, 수료 후 미크바컴퍼니 연계 학교·기관·기업 출강 파견 및 교안·재료 지원."
             },
-            "description": "별도 문의 — 카카오채널 문의"
+            "description": "맞춤 견적 — 카카오톡 채널 문의"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "ISCAA 창업반 (수료증 · 공방 창업)",
+              "description": "수제비누 공방이나 브랜드 창업을 준비하는 분을 위한 과정. 제품 기획·원가·판매·수업 운영 실전 기초, 미크바랩앤툴즈 자체디자인 몰드·자재 공급 연계, ISCAA 수료증 발급."
+            },
+            "description": "맞춤 견적 — 카카오톡 채널 문의"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "ISCAA 해외비즈니스반 (해외 현지 수업 · 사업)",
+              "description": "선교사님, 해외 파견 근무자 가족, 해외 현지에서 비누 수업·소규모 사업을 준비하는 분을 위한 과정. 현지 환경에 맞춘 커리큘럼·재료 구성 맞춤 코칭. 대면 수업 · 줌(Zoom) 실시간 온라인 수업 가능(해외 현지에서도 참여 가능). 태국 선교사님 수료 후 현지 수업 진행 사례."
+            },
+            "description": "맞춤 견적 — 카카오톡 채널 문의"
           },
           {
             "@type": "Offer",
@@ -226,7 +244,7 @@
           "name": "강사 파견이나 강사반·창업반·해외비즈니스반도 있나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "네. 학교·기관·기업 출강과 함께 Class Coordination (출강 강사용 수업 기획)·강사 파견·전용 몰드·재료 공급을 진행하며, ISCAA (국제비누화장품아카데미협회) 교육 과정으로 강사 양성(강사반)·공방/브랜드 창업(창업반)·해외 비즈니스 과정(해외비즈니스반)을 운영합니다. 일정과 견적은 카카오채널로 문의해 주세요."
+            "text": "네. 학교·기관·기업 출강과 함께 Class Coordination (출강 강사용 수업 기획)·강사 파견·전용 몰드·재료 공급을 진행하며, ISCAA(국제비누화장품아카데미협회) 교육 과정으로 강사반·창업반·해외비즈니스반을 운영합니다. 강사반은 수제비누·화장품 수업을 직접 기획하고 가르치고 싶은 분을 위한 과정으로 커리큘럼·교안·수업 운영 노하우, ISCAA 수료증 발급, 수료 후 미크바컴퍼니 연계 학교·기관·기업 출강 파견 및 교안·재료 지원을 안내합니다. 창업반은 수제비누 공방이나 브랜드 창업을 준비하는 분을 위한 과정으로 제품 기획·원가·판매·수업 운영 실전 기초, 미크바랩앤툴즈 자체디자인 몰드·자재 공급 연계, ISCAA 수료증 발급을 다룹니다. 해외비즈니스반은 선교사님·해외 파견 근무자 가족·해외 현지에서 비누 수업과 소규모 사업을 준비하는 분을 위한 과정으로, 현지 환경에 맞춘 커리큘럼·재료 구성 맞춤 코칭을 진행하며 대면 수업과 줌(Zoom) 실시간 온라인 수업 모두 가능해 해외 현지에서도 참여할 수 있습니다. 과정별 일정과 비용은 맞춤 견적으로 카카오톡 채널에서 안내해 드립니다."
           }
         },
         {
@@ -442,6 +460,147 @@ button{-webkit-tap-highlight-color:transparent}
 .site-head.is-on-dark .head-cta:hover{background:var(--lime);color:#111;border-color:var(--lime)}
 @media (max-width:900px){.head-cta{display:none}}
 @media (max-width:720px){.nav{display:none}}
+
+/* ------------------------------------------------------------------ Top highlight carousel */
+.hcar{
+  position:relative;background:var(--bg);
+  padding:clamp(14px,1.8vw,22px) 0 clamp(14px,1.8vw,20px);
+  border-bottom:1px solid var(--line);
+}
+.hcar-in{display:flex;flex-direction:column;gap:clamp(10px,1.2vw,14px)}
+.hcar-head{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0}
+.hcar-kicker{
+  display:inline-flex;align-items:center;gap:9px;min-width:0;
+  font-family:var(--disp);font-size:11px;font-weight:700;letter-spacing:.22em;color:var(--ink-2);
+  white-space:nowrap;
+}
+.hcar-kicker .dot{
+  width:7px;height:7px;border-radius:50%;background:var(--accent);flex-shrink:0;
+  box-shadow:0 0 0 4px var(--accent-2);
+}
+.hcar-kicker em{
+  font-style:normal;font-family:var(--sans);font-size:12px;font-weight:600;
+  letter-spacing:-.01em;color:var(--ink-3);overflow:hidden;text-overflow:ellipsis;
+}
+.hcar-ctrl{display:flex;align-items:center;gap:6px;flex-shrink:0}
+.hcar-count{
+  min-width:46px;text-align:center;
+  font-family:var(--disp);font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--ink-3);
+  font-feature-settings:"tnum";
+}
+.hcar-count b{color:var(--ink);font-weight:800}
+.hcar-btn{
+  appearance:none;-webkit-appearance:none;
+  display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;padding:0;border-radius:50%;
+  border:1px solid var(--line-2);background:var(--bg);color:var(--ink);
+  font-family:var(--disp);font-size:16px;line-height:1;cursor:pointer;
+  transition:background .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease),transform .2s var(--ease);
+}
+.hcar-btn:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.hcar-btn:active{transform:scale(.94)}
+.hcar-pause{
+  width:auto;min-width:44px;padding:0 14px;border-radius:999px;
+  font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:-.01em;
+}
+.hcar-pause .ic-play{display:none}
+.hcar-pause[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.hcar-pause[aria-pressed="true"] .ic-pause{display:none}
+.hcar-pause[aria-pressed="true"] .ic-play{display:inline}
+.hcar-pause[hidden]{display:none}
+.hcar-vp{
+  position:relative;overflow:hidden;min-width:0;
+  border:1px solid var(--line);border-radius:clamp(14px,1.5vw,20px);
+  background:var(--band);
+  touch-action:pan-y;cursor:grab;
+}
+.hcar-vp:active{cursor:grabbing}
+.hcar-vp:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.hcar-track{display:flex;transition:transform .68s var(--ease);will-change:transform}
+.hcar-slide{
+  flex:0 0 100%;min-width:0;
+  display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);
+  align-items:center;column-gap:clamp(18px,3vw,48px);
+  padding:clamp(14px,1.8vw,26px) clamp(14px,2.4vw,36px) clamp(14px,1.8vw,26px) clamp(14px,1.8vw,26px);
+}
+.hcar-media{
+  position:relative;min-width:0;height:clamp(220px,31vh,320px);
+  display:flex;align-items:center;justify-content:center;
+  border-radius:clamp(10px,1.1vw,14px);overflow:hidden;
+  border:1px solid var(--line);
+  background:radial-gradient(circle at 26% 18%,var(--glow),transparent 62%),var(--bg);
+}
+.hcar-media img{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none;-webkit-user-drag:none;user-select:none}
+.hcar-copy{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:clamp(8px,.9vw,12px)}
+.hcar-badges{display:flex;flex-wrap:wrap;gap:6px}
+.hc-badge{
+  display:inline-flex;align-items:center;line-height:1.3;min-height:28px;padding:3px 12px;border-radius:999px;
+  font-size:11.5px;font-weight:800;letter-spacing:-.005em;
+  color:var(--accent);background:var(--accent-2);
+  border:1px solid color-mix(in srgb,var(--accent) 24%,transparent);
+  word-break:keep-all;
+}
+.hc-badge.hc-hot{color:var(--on-accent);background:var(--hot);border-color:var(--hot)}
+.hc-badge.hc-ink{color:var(--ink);background:transparent;border-color:var(--line-2)}
+.hcar-meta{
+  display:flex;flex-wrap:wrap;align-items:center;gap:4px 9px;
+  font-family:var(--disp);font-size:11.5px;font-weight:700;letter-spacing:.12em;color:var(--ink-2);
+}
+.hcar-meta time{color:var(--ink)}
+.hcar-meta .news-dot{width:4px;height:4px;border-radius:50%;background:var(--accent);flex-shrink:0}
+.hcar-title{
+  margin:0;font-size:clamp(24px,3.1vw,42px);line-height:1.1;font-weight:800;
+  letter-spacing:-.04em;word-break:keep-all;
+}
+.hcar-title .ol{color:var(--accent)}
+.hcar-desc{
+  max-width:44em;font-size:clamp(13.5px,1.1vw,15.5px);line-height:1.68;
+  color:var(--ink-2);word-break:keep-all;
+}
+.hcar-desc strong{color:var(--ink);font-weight:700}
+.hcar-price{
+  display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;
+  font-size:clamp(13px,1.05vw,14.5px);color:var(--ink-2);
+}
+.hcar-price strong{
+  font-family:var(--disp);font-size:clamp(19px,2vw,26px);font-weight:800;
+  letter-spacing:-.03em;color:var(--accent);font-feature-settings:"tnum";
+}
+.hcar-price s{color:var(--ink-3);font-size:1em}
+.hcar-price .hcar-was{font-size:.92em;color:var(--ink-2)}
+.hcar-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+.hcar-actions .btn{min-height:46px;padding:0 20px;font-size:14px}
+.hcar-actions .btn .arr{font-size:13px}
+.hcar-dots{display:flex;align-items:center;justify-content:center;gap:2px}
+.hcar-dot{
+  appearance:none;-webkit-appearance:none;border:0;background:transparent;cursor:pointer;
+  width:44px;height:28px;padding:0;border-radius:999px;
+  display:inline-flex;align-items:center;justify-content:center;
+}
+.hcar-dot::before{
+  content:"";display:block;width:8px;height:8px;border-radius:999px;
+  background:var(--line-2);
+  transition:width .35s var(--ease),background .35s var(--ease);
+}
+.hcar-dot:hover::before{background:var(--ink-3)}
+.hcar-dot.is-active::before{width:26px;background:var(--accent)}
+@media (max-width:899px){
+  .hcar-slide{grid-template-columns:minmax(0,1fr);row-gap:12px;padding:14px}
+  .hcar-media{height:auto;aspect-ratio:4 / 3;max-height:min(64vw,300px)}
+  .hcar-title{font-size:clamp(22px,6.2vw,34px)}
+}
+@media (max-width:600px){
+  .hcar-kicker em{display:none}
+  .hcar-kicker{font-size:10px;letter-spacing:.18em}
+  .hcar-count{min-width:40px;font-size:10.5px}
+  .hcar-ctrl{gap:4px}
+  .hcar-pause{padding:0 11px;font-size:11px}
+  .hcar-actions{gap:6px}
+  .hcar-actions .btn{padding:0 16px;font-size:13.5px}
+  .hcar-desc{font-size:13.5px;line-height:1.62}
+  .hcar-price .hcar-sep{display:none}
+  .hcar-price > span{display:inline-block}
+}
 
 /* ------------------------------------------------------------------ Hero */
 .hero{
@@ -953,6 +1112,67 @@ button{-webkit-tap-highlight-color:transparent}
   .kids-programs li{gap:9px}
 }
 
+/* ------------------------------------------------------------------ ISCAA tracks (in 02) */
+.iscaa-tracks{
+  margin:0 0 clamp(32px,4.4vw,60px);
+  padding:clamp(26px,3.2vw,44px) 0 clamp(28px,3.4vw,46px);
+  border-top:1px solid var(--line-2);border-bottom:1px solid var(--line);
+}
+.it-head{display:flex;flex-direction:column;gap:8px;max-width:66ch}
+.it-kicker{font-family:var(--disp);font-size:10.5px;font-weight:700;letter-spacing:.22em;color:var(--accent)}
+.it-head h3{font-size:clamp(22px,2.6vw,34px);font-weight:800;letter-spacing:-.04em;line-height:1.16;word-break:keep-all}
+.it-lede{font-size:clamp(13.5px,1.05vw,15px);line-height:1.7;color:var(--ink-2);word-break:keep-all}
+.it-lede strong{color:var(--ink);font-weight:700}
+.it-grid{
+  list-style:none;margin:clamp(18px,2.4vw,30px) 0 0;padding:0;
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:clamp(12px,1.4vw,20px);
+}
+.it-card{
+  min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:12px;
+  padding:clamp(18px,2vw,26px);
+  background:var(--bg);border:1px solid var(--line-2);border-radius:var(--r);
+  transition:border-color .4s var(--ease),transform .4s var(--ease);
+}
+.it-card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.it-badge{
+  display:inline-flex;align-items:center;line-height:1.3;padding:5px 11px;border-radius:999px;
+  font-size:11.5px;font-weight:800;letter-spacing:-.005em;
+  color:var(--accent);background:var(--accent-2);
+  border:1px solid color-mix(in srgb,var(--accent) 24%,transparent);
+  white-space:nowrap;
+}
+.it-badge.it-badge-ink{color:var(--ink);background:transparent;border-color:var(--line-2)}
+.it-name{margin:0;font-size:clamp(22px,2.2vw,30px);font-weight:800;letter-spacing:-.04em;line-height:1.1}
+.it-dl{margin:0;display:flex;flex-direction:column;gap:10px;width:100%}
+.it-dl > div{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:start}
+.it-dl dt{font-size:11px;font-weight:800;letter-spacing:.04em;line-height:1.9;color:var(--accent)}
+.it-dl dd{margin:0;font-size:clamp(13px,1vw,14.5px);line-height:1.65;color:var(--ink-2);word-break:keep-all}
+.it-dl dd strong{color:var(--ink);font-weight:700}
+.it-note{
+  font-size:12.5px;line-height:1.6;color:var(--ink-2);word-break:keep-all;
+  padding-left:12px;border-left:2px solid var(--accent);
+}
+.it-price{
+  margin-top:auto;padding-top:12px;width:100%;border-top:1px solid var(--line);
+  font-size:13px;font-weight:700;letter-spacing:-.01em;color:var(--ink);
+}
+.it-cta{
+  display:inline-flex;align-items:center;gap:6px;min-height:40px;
+  font-size:13.5px;font-weight:800;letter-spacing:-.015em;color:var(--accent);text-decoration:none;
+  transition:color .3s var(--ease);
+}
+.it-cta span{font-family:var(--disp);transition:transform .3s var(--ease)}
+.it-cta:hover{color:var(--ink)}
+.it-cta:hover span{transform:translateX(4px)}
+.it-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;margin-top:clamp(18px,2.2vw,28px)}
+.it-foot p{font-size:13.5px;line-height:1.65;color:var(--ink-2)}
+.it-foot p strong{color:var(--ink);font-weight:700}
+@media (max-width:860px){
+  .it-grid{grid-template-columns:minmax(0,1fr)}
+  .it-foot .btn{width:100%}
+}
+
 /* ------------------------------------------------------------------ 03 FAQ */
 .faq-layout{
   display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);
@@ -1105,6 +1325,7 @@ button{-webkit-tap-highlight-color:transparent}
   html{scroll-behavior:auto}
   .hero-copy > *,.hero-visual{animation:none!important}
   .hero-slide{transition:none}
+  .hcar-track{transition:none!important}
   .marquee-track{animation:none!important;width:100%;justify-content:center}
   .marquee-group[aria-hidden="true"]{display:none}
   .marquee-group{flex-wrap:wrap;justify-content:center;padding:0 var(--pad)}
@@ -1114,7 +1335,7 @@ button{-webkit-tap-highlight-color:transparent}
   .studio-row:hover{padding-left:0}
 }
 </style>
-<noscript><style>.hero-tabs{display:none}.faq-a{grid-template-rows:1fr!important}</style></noscript>
+<noscript><style>.hero-tabs{display:none}.hcar-ctrl,.hcar-dots{display:none}.faq-a{grid-template-rows:1fr!important}</style></noscript>
 </head>
 <body>
 <script>document.documentElement.classList.add('js');</script>
@@ -1142,8 +1363,106 @@ button{-webkit-tap-highlight-color:transparent}
 
 <main id="main">
 
+  <!-- ============================== TOP HIGHLIGHT CAROUSEL ============================== -->
+  <section class="hcar" id="top" data-hcar aria-roledescription="carousel" aria-label="최근 중요한 소식 하이라이트">
+    <div class="wrap hcar-in">
+      <div class="hcar-head">
+        <p class="hcar-kicker"><span class="dot" aria-hidden="true"></span>HIGHLIGHT<em>지금 꼭 보셔야 할 소식</em></p>
+        <div class="hcar-ctrl">
+          <button type="button" class="hcar-btn hcar-pause" data-hcar-pause aria-pressed="false" aria-label="자동 넘김 일시정지"><span class="ic-pause" aria-hidden="true">일시정지</span><span class="ic-play" aria-hidden="true">재생</span></button>
+          <button type="button" class="hcar-btn" data-hcar-prev aria-label="이전 소식"><span aria-hidden="true">←</span></button>
+          <span class="hcar-count" aria-hidden="true"><b data-hcar-cur>01</b> / 04</span>
+          <button type="button" class="hcar-btn" data-hcar-next aria-label="다음 소식"><span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+
+      <div class="hcar-vp" data-hcar-vp tabindex="0" role="group" aria-label="소식 슬라이드 — 좌우 화살표나 스와이프로 넘길 수 있습니다">
+        <div class="hcar-track" data-hcar-track>
+
+          <!-- 1 · 겨울방학 키즈 원데이클래스 -->
+          <article class="hcar-slide is-active" data-hcar-slide aria-roledescription="slide" aria-label="1 / 4 · 겨울방학 키즈 원데이클래스">
+            <div class="hcar-media">
+              <img src="winter-kids-class.jpg" alt="겨울방학 키즈 원데이클래스 포스터 — 보석비누·젤리비누·디저트비누·아이스크림 버블바, 1회 35,000원, 인기 4회 패키지 126,000원(정상가 140,000원)" width="1080" height="1350" fetchpriority="high" decoding="async">
+            </div>
+            <div class="hcar-copy">
+              <div class="hcar-badges">
+                <span class="hc-badge">겨울방학 특강</span>
+                <span class="hc-badge hc-hot">인기 4회 패키지</span>
+              </div>
+              <h2 class="hcar-title">겨울방학 <span class="ol">키즈 원데이클래스</span></h2>
+              <p class="hcar-desc">초·중·고등학생 · 2~4인 소수정원<br>보석비누·젤리비누·디저트비누·아이스크림 버블바 중 골라 듣는 원데이클래스</p>
+              <p class="hcar-price"><span>1회 <strong>35,000원</strong></span><span class="hcar-sep" aria-hidden="true">·</span><span>4회 패키지 <strong>126,000원</strong> <span class="hcar-was">정상가 <s>140,000원</s> · 10% 할인</span></span></p>
+              <div class="hcar-actions">
+                <a class="btn btn-solid" href="#kids">수업 자세히 보기 <span class="arr" aria-hidden="true">→</span></a>
+                <a class="btn btn-line" href="https://pf.kakao.com/_FCxeRn/chat" target="_blank" rel="noopener">카카오톡 예약 문의 <span class="arr" aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2 · 신구대학교 업무협약(MOU) 체결 -->
+          <article class="hcar-slide" data-hcar-slide aria-roledescription="slide" aria-label="2 / 4 · 신구대학교 업무협약(MOU) 체결" aria-hidden="true">
+            <div class="hcar-media">
+              <img src="mou-shingu-card.jpg" alt="미크바컴퍼니 × 신구대학교 업무협약(MOU) 체결 카드뉴스 — 2026. 11. 30" width="1080" height="1350" loading="lazy" decoding="async">
+            </div>
+            <div class="hcar-copy">
+              <div class="hcar-badges"><span class="hc-badge">NEWS · PARTNERSHIP</span></div>
+              <p class="hcar-meta"><time datetime="2026-11-30">2026. 11. 30</time><span class="news-dot" aria-hidden="true"></span><span>업무협약(MOU) 체결</span></p>
+              <h2 class="hcar-title">미크바컴퍼니 × 신구대학교<br><span class="ol">업무협약(MOU) 체결</span></h2>
+              <p class="hcar-desc">대학과 지역을 잇는 수제비누·제로웨이스트 교육을 함께 이어갑니다.</p>
+              <div class="hcar-actions">
+                <a class="btn btn-solid" href="#news">소식 보기 <span class="arr" aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3 · 자체디자인 몰드 출시 -->
+          <article class="hcar-slide" data-hcar-slide aria-roledescription="slide" aria-label="3 / 4 · 자체디자인 몰드 출시" aria-hidden="true">
+            <div class="hcar-media">
+              <img src="sheep-mold.jpg" alt="2027 붉은 양 비누 몰드 — 미크바랩앤툴즈 자체디자인 실리콘 몰드와 완성된 양 모양 비누" width="1000" height="1000" loading="lazy" decoding="async">
+            </div>
+            <div class="hcar-copy">
+              <div class="hcar-badges"><span class="hc-badge">비누 만드는 분들을 위한 · 자체디자인</span></div>
+              <h2 class="hcar-title">자체디자인 몰드 출시</h2>
+              <p class="hcar-desc">수제비누 공방 원장님 · 강사님 · 소퍼를 위해 미크바랩앤툴즈가 직접 디자인한 2027 붉은 양 비누 몰드</p>
+              <p class="hcar-price"><strong>19,800원</strong></p>
+              <div class="hcar-actions">
+                <a class="btn btn-solid" href="#objects">몰드 자세히 보기 <span class="arr" aria-hidden="true">→</span></a>
+                <a class="btn btn-line" href="https://smartstore.naver.com/mikvahsoapnbath" target="_blank" rel="noopener">스마트스토어 <span class="arr" aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4 · 미크바 복주머니비누 -->
+          <article class="hcar-slide" data-hcar-slide aria-roledescription="slide" aria-label="4 / 4 · 미크바 복주머니비누" aria-hidden="true">
+            <div class="hcar-media">
+              <img src="bokjumeoni-gift.jpg" alt="미크바 복주머니비누 — 복주머니 모양 수제비누와 미크바 쇼핑백" width="1000" height="1000" loading="lazy" decoding="async">
+            </div>
+            <div class="hcar-copy">
+              <div class="hcar-badges"><span class="hc-badge hc-ink">2027 새해 선물</span></div>
+              <h2 class="hcar-title">미크바 복주머니비누</h2>
+              <p class="hcar-desc">파스텔빛 무늬와 금빛 福 장식을 담은 복주머니 모양 수제비누 · 설·명절 선물, 기관·행사 단체 답례품 맞춤 견적</p>
+              <p class="hcar-price"><strong>6,500원</strong><span>쇼핑백 옵션 +1,000원</span></p>
+              <div class="hcar-actions">
+                <a class="btn btn-solid" href="#objects">제품 보기 <span class="arr" aria-hidden="true">→</span></a>
+                <a class="btn btn-line" href="https://pf.kakao.com/_FCxeRn/chat" target="_blank" rel="noopener">단체 맞춤 문의 <span class="arr" aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <div class="hcar-dots" role="group" aria-label="소식 선택">
+        <button type="button" class="hcar-dot is-active" data-hcar-dot aria-label="1번 소식 — 겨울방학 키즈 원데이클래스" aria-current="true"></button>
+        <button type="button" class="hcar-dot" data-hcar-dot aria-label="2번 소식 — 신구대학교 업무협약(MOU) 체결"></button>
+        <button type="button" class="hcar-dot" data-hcar-dot aria-label="3번 소식 — 자체디자인 몰드 출시"></button>
+        <button type="button" class="hcar-dot" data-hcar-dot aria-label="4번 소식 — 미크바 복주머니비누"></button>
+      </div>
+    </div>
+  </section>
+
   <!-- ============================== HERO ============================== -->
-  <section class="hero" id="top" aria-labelledby="hero-title">
+  <section class="hero" id="hero" aria-labelledby="hero-title">
     <div class="hero-copy">
       <p class="hero-kicker"><span class="dot" aria-hidden="true"></span>BUNDANG · SUNAE-DONG — MIKVAH SOAP &amp; BATH</p>
       <h1 id="hero-title">손으로 빚는<br><span class="yr">2027</span> 오브제 스튜디오</h1>
@@ -1467,6 +1786,53 @@ button{-webkit-tap-highlight-color:transparent}
         </figure>
       </article>
 
+      <!-- ISCAA academy tracks: 강사반 · 창업반 · 해외비즈니스반 -->
+      <div class="iscaa-tracks" id="iscaa-tracks" data-reveal>
+        <div class="it-head">
+          <span class="it-kicker">ISCAA ACADEMY · 세 가지 과정</span>
+          <h3 id="h-iscaa-tracks">강사반 · 창업반 · 해외비즈니스반</h3>
+          <p class="it-lede">ISCAA(국제비누화장품아카데미협회) 교육 과정입니다. 강사반·창업반 수료 시 <strong>ISCAA 수료증</strong>을 발급하며, 과정별 일정과 비용은 카카오톡 채널로 상담해 주세요.</p>
+        </div>
+        <ul class="it-grid">
+          <li class="it-card">
+            <span class="it-badge">수료증 · 강사 파견</span>
+            <h4 class="it-name">강사반</h4>
+            <dl class="it-dl">
+              <div><dt>대상</dt><dd>수제비누·화장품 수업을 직접 기획하고 가르치고 싶은 분</dd></div>
+              <div><dt>핵심</dt><dd>커리큘럼·교안·수업 운영 노하우 + <strong>ISCAA 수료증</strong> 발급 + 수료 후 미크바컴퍼니 연계 학교·기관·기업 출강 파견 및 교안·재료 지원</dd></div>
+            </dl>
+            <p class="it-price">맞춤 견적 · 카카오톡 채널 문의</p>
+            <a class="it-cta" href="https://pf.kakao.com/_FCxeRn/chat" target="_blank" rel="noopener">카카오톡 채널로 과정 상담 <span aria-hidden="true">→</span></a>
+          </li>
+          <li class="it-card">
+            <span class="it-badge">수료증 · 공방 창업</span>
+            <h4 class="it-name">창업반</h4>
+            <dl class="it-dl">
+              <div><dt>대상</dt><dd>수제비누 공방이나 브랜드 창업을 준비하는 분</dd></div>
+              <div><dt>핵심</dt><dd>제품 기획·원가·판매·수업 운영 실전 기초 + 미크바랩앤툴즈 자체디자인 몰드·자재 공급 연계 + <strong>ISCAA 수료증</strong> 발급</dd></div>
+            </dl>
+            <p class="it-price">맞춤 견적 · 카카오톡 채널 문의</p>
+            <a class="it-cta" href="https://pf.kakao.com/_FCxeRn/chat" target="_blank" rel="noopener">카카오톡 채널로 과정 상담 <span aria-hidden="true">→</span></a>
+          </li>
+          <li class="it-card">
+            <span class="it-badge it-badge-ink">해외 현지 수업 · 사업</span>
+            <h4 class="it-name">해외비즈니스반</h4>
+            <dl class="it-dl">
+              <div><dt>대상</dt><dd>선교사님, 해외 파견 근무자 가족, 해외 현지에서 비누 수업·소규모 사업을 준비하는 분</dd></div>
+              <div><dt>핵심</dt><dd>현지 환경에 맞춘 커리큘럼·재료 구성 맞춤 코칭</dd></div>
+              <div><dt>수업</dt><dd><strong>대면 수업 · 줌(Zoom) 실시간 온라인 수업 가능</strong> — 해외 현지에서도 참여할 수 있습니다</dd></div>
+            </dl>
+            <p class="it-note">태국 선교사님 수료 후 현지 수업 진행 사례</p>
+            <p class="it-price">맞춤 견적 · 카카오톡 채널 문의</p>
+            <a class="it-cta" href="https://pf.kakao.com/_FCxeRn/chat" target="_blank" rel="noopener">카카오톡 채널로 과정 상담 <span aria-hidden="true">→</span></a>
+          </li>
+        </ul>
+        <div class="it-foot">
+          <p><strong>세 과정 모두 맞춤 견적 · 카카오톡 채널 문의</strong>로 안내해 드립니다.</p>
+          <a class="btn btn-line" href="https://pf.kakao.com/_FCxeRn/chat" target="_blank" rel="noopener">카카오톡 채널로 과정 상담 <span class="arr" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
       <ol class="studio-list">
         <li class="studio-row" data-reveal>
           <span class="studio-no" aria-hidden="true">01</span>
@@ -1480,9 +1846,9 @@ button{-webkit-tap-highlight-color:transparent}
           <span class="studio-no" aria-hidden="true">02</span>
           <div class="studio-main">
             <h3>강사반 · 창업반 · 해외비즈니스반</h3>
-            <p>ISCAA 교육 과정 · 강사 양성 및 파견 연계 · 공방/브랜드 창업 · 해외 비즈니스 과정</p>
+            <p>ISCAA 교육 과정 · 커리큘럼·교안·수업 운영 노하우 · 창업 실전 기초 · 해외 맞춤 코칭 · ISCAA 수료증 발급</p>
           </div>
-          <span class="studio-price quote">별도 문의</span>
+          <span class="studio-price quote">맞춤 견적</span>
         </li>
         <li class="studio-row" data-reveal style="--d:120ms">
           <span class="studio-no" aria-hidden="true">03</span>
@@ -1620,7 +1986,7 @@ button{-webkit-tap-highlight-color:transparent}
               </button>
             </h3>
             <div class="faq-a" id="faq-a7" role="region" aria-labelledby="faq-q7">
-              <div class="faq-a-inner"><p>네. 학교·기관·기업 출강과 함께 Class Coordination (출강 강사용 수업 기획)·강사 파견·전용 몰드·재료 공급을 진행하며, ISCAA (국제비누화장품아카데미협회) 교육 과정으로 강사 양성(강사반)·공방/브랜드 창업(창업반)·해외 비즈니스 과정(해외비즈니스반)을 운영합니다. 일정과 견적은 카카오채널로 문의해 주세요.</p></div>
+              <div class="faq-a-inner"><p>네. 학교·기관·기업 출강과 함께 Class Coordination (출강 강사용 수업 기획)·강사 파견·전용 몰드·재료 공급을 진행하며, ISCAA(국제비누화장품아카데미협회) 교육 과정으로 강사반·창업반·해외비즈니스반을 운영합니다. 강사반은 수제비누·화장품 수업을 직접 기획하고 가르치고 싶은 분을 위한 과정으로 커리큘럼·교안·수업 운영 노하우, ISCAA 수료증 발급, 수료 후 미크바컴퍼니 연계 학교·기관·기업 출강 파견 및 교안·재료 지원을 안내합니다. 창업반은 수제비누 공방이나 브랜드 창업을 준비하는 분을 위한 과정으로 제품 기획·원가·판매·수업 운영 실전 기초, 미크바랩앤툴즈 자체디자인 몰드·자재 공급 연계, ISCAA 수료증 발급을 다룹니다. 해외비즈니스반은 선교사님·해외 파견 근무자 가족·해외 현지에서 비누 수업과 소규모 사업을 준비하는 분을 위한 과정으로, 현지 환경에 맞춘 커리큘럼·재료 구성 맞춤 코칭을 진행하며 대면 수업과 줌(Zoom) 실시간 온라인 수업 모두 가능해 해외 현지에서도 참여할 수 있습니다. 과정별 일정과 비용은 맞춤 견적으로 카카오톡 채널에서 안내해 드립니다.</p></div>
             </div>
           </div>
           <div class="faq-item">
@@ -1752,6 +2118,98 @@ button{-webkit-tap-highlight-color:transparent}
       });
     }, {threshold:0.08, rootMargin:'0px 0px -6% 0px'});
     reveals.forEach(function(el){ io.observe(el); });
+  }
+
+  /* Top highlight carousel */
+  var hcar = doc.querySelector('[data-hcar]');
+  if(hcar){
+    var hTrack = hcar.querySelector('[data-hcar-track]');
+    var hVp = hcar.querySelector('[data-hcar-vp]');
+    var hSlides = [].slice.call(hcar.querySelectorAll('[data-hcar-slide]'));
+    var hDots = [].slice.call(hcar.querySelectorAll('[data-hcar-dot]'));
+    var hCur = hcar.querySelector('[data-hcar-cur]');
+    var hPrev = hcar.querySelector('[data-hcar-prev]');
+    var hNext = hcar.querySelector('[data-hcar-next]');
+    var hPause = hcar.querySelector('[data-hcar-pause]');
+    var hLen = hSlides.length;
+    var hIdx = 0, hTimer = null, hHover = false, hFocus = false, hUserPaused = false, hTouch = false;
+    var hDrag = false, hLock = null, hSx = 0, hSy = 0;
+
+    var hRender = function(i){
+      hIdx = ((i % hLen) + hLen) % hLen;
+      hTrack.style.transform = 'translate3d(' + (-hIdx * 100) + '%,0,0)';
+      hSlides.forEach(function(s, k){
+        var on = k === hIdx;
+        s.classList.toggle('is-active', on);
+        s.setAttribute('aria-hidden', on ? 'false' : 'true');
+        [].slice.call(s.querySelectorAll('a,button')).forEach(function(el){ el.tabIndex = on ? 0 : -1; });
+      });
+      hDots.forEach(function(d, k){
+        var on = k === hIdx;
+        d.classList.toggle('is-active', on);
+        if(on){ d.setAttribute('aria-current', 'true'); } else { d.removeAttribute('aria-current'); }
+      });
+      if(hCur){ hCur.textContent = ('0' + (hIdx + 1)).slice(-2); }
+    };
+    var hStop = function(){ if(hTimer){ clearInterval(hTimer); hTimer = null; } };
+    var hPlay = function(){
+      hStop();
+      if(reduce || hUserPaused || hHover || hFocus || hTouch || doc.hidden){ return; }
+      hTimer = setInterval(function(){ hRender(hIdx + 1); }, 5000);
+    };
+
+    if(hPause){
+      if(reduce){ hPause.hidden = true; }
+      hPause.addEventListener('click', function(){
+        hUserPaused = !hUserPaused;
+        hPause.setAttribute('aria-pressed', hUserPaused ? 'true' : 'false');
+        hPause.setAttribute('aria-label', hUserPaused ? '자동 넘김 다시 시작' : '자동 넘김 일시정지');
+        if(hUserPaused){ hStop(); } else { hPlay(); }
+      });
+    }
+    if(hPrev){ hPrev.addEventListener('click', function(){ hRender(hIdx - 1); hPlay(); }); }
+    if(hNext){ hNext.addEventListener('click', function(){ hRender(hIdx + 1); hPlay(); }); }
+    hDots.forEach(function(d, k){ d.addEventListener('click', function(){ hRender(k); hPlay(); }); });
+
+    hcar.addEventListener('pointerenter', function(e){ if(e.pointerType === 'mouse'){ hHover = true; hStop(); } });
+    hcar.addEventListener('pointerleave', function(e){ if(e.pointerType === 'mouse'){ hHover = false; hPlay(); } });
+    hcar.addEventListener('focusin', function(e){
+      var fv = true;
+      try { fv = !!(e.target.matches && e.target.matches(':focus-visible')); } catch(err){}
+      if(fv){ hFocus = true; hStop(); }
+    });
+    hcar.addEventListener('focusout', function(e){ if(!hcar.contains(e.relatedTarget)){ hFocus = false; hPlay(); } });
+
+    if(hVp){
+      hVp.addEventListener('keydown', function(e){
+        if(e.key === 'ArrowRight'){ e.preventDefault(); hRender(hIdx + 1); hPlay(); }
+        else if(e.key === 'ArrowLeft'){ e.preventDefault(); hRender(hIdx - 1); hPlay(); }
+      });
+      hVp.addEventListener('pointerdown', function(e){
+        if(e.pointerType === 'mouse' && e.button !== 0){ return; }
+        hDrag = true; hLock = null; hSx = e.clientX; hSy = e.clientY; hTouch = true; hStop();
+      });
+      hVp.addEventListener('pointermove', function(e){
+        if(!hDrag){ return; }
+        var dx = e.clientX - hSx, dy = e.clientY - hSy;
+        if(hLock === null && (Math.abs(dx) > 8 || Math.abs(dy) > 8)){ hLock = Math.abs(dx) > Math.abs(dy) ? 'x' : 'y'; }
+      });
+      var hEnd = function(e){
+        if(!hDrag){ return; }
+        hDrag = false;
+        var dx = (e.clientX || 0) - hSx;
+        if(hLock === 'x' && Math.abs(dx) > 40){ hRender(hIdx + (dx < 0 ? 1 : -1)); }
+        hLock = null; hTouch = false; hPlay();
+      };
+      hVp.addEventListener('pointerup', hEnd);
+      hVp.addEventListener('pointercancel', function(){ hDrag = false; hLock = null; hTouch = false; hPlay(); });
+      hVp.addEventListener('dragstart', function(e){ e.preventDefault(); });
+    }
+
+    doc.addEventListener('visibilitychange', function(){ if(doc.hidden){ hStop(); } else { hPlay(); } });
+
+    hRender(0);
+    hPlay();
   }
 
   /* Hero object showcase */
